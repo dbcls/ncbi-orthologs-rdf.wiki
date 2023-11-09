@@ -1,4 +1,3 @@
-Welcome to the ncbi-orthologs-rdf wiki!
 ## gene_ortholog
 2022-05-11
 * 3カラム目のrelationshipは全てOrtholog
