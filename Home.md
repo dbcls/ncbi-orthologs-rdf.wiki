@@ -1,3 +1,7 @@
+vertebrates, insects etc. のゲノム
+* All vs all の生物種でリンクがあるわけではない
+* リファレンスゲノム(ヒトなど)の遺伝子をハブとして、新しいゲノムの遺伝子へリンクしている
+
 For 19,584 human genes, orthologous genes were identified in other organisms
 
 List of 578 organisms:
