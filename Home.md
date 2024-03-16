@@ -1,11 +1,13 @@
-* bin/ moved from https://github.com/dbcls/ncbigene-rdf
+For 19,584 human genes, orthologous genes were identified in other organisms
 
-## 2023-06-01
-* `:hasOrtholog`のリンクを双方向に張った. (パフォーマンス改善のため)
+List of 578 organisms:
+* https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/ncbi_orthologs_human.organism_list.tsv
 
-## 2022-05-11
-* 3カラム目のrelationshipは全てOrtholog
+Number of organisms that have orthologs for each of the 19,584 human genes
+* https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/ncbi_orthologs_human.count_organisms.tsv
 
-vertebrates, insects etc. のゲノム
-* All vs all の生物種でリンクがあるわけではない
-* リファレンスゲノム(ヒトなど)の遺伝子をハブとして、新しいゲノムの遺伝子へリンクしている？
+Binary profile for each human gene (19,584 rows x 578 columns)
+* https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/ncbi_orthologs_human.binary_pattern
+
+Orthologous genes for each human gene (19,584 rows x 578 columns)
+* https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/ncbi_orthologs_human.gene_ids
