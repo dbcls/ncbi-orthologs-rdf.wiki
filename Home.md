@@ -1,3 +1,8 @@
+# ヒト-マウス
+[human-mouse](https://github.com/dbcls/ncbi-orthologs-rdf/wiki/human-mouse)
+
+# Memo
+
 vertebrates, insects etc. のゲノム
 * All vs all の生物種でリンクがあるわけではない
 * リファレンスゲノム(ヒトなど)の遺伝子をハブとして、新しいゲノムの遺伝子へリンクしている
