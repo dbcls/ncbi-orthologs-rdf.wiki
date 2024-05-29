@@ -1,4 +1,3 @@
-# ヒト-マウス
 [human-mouse](https://github.com/dbcls/ncbi-orthologs-rdf/wiki/human-mouse)
 
 # Memo
