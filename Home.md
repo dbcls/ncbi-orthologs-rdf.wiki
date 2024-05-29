@@ -1,5 +1,8 @@
 # Pages
 [human-mouse](https://github.com/dbcls/ncbi-orthologs-rdf/wiki/human-mouse)
+* 16,776 one-to-one pairs
+  * 15,679 preserved from HomoloGene
+* Table: [human_mouse.tsv](https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/human_mouse.tsv)
 
 # Memo
 
