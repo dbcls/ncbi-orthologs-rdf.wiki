@@ -1,8 +1,8 @@
 # Pages
 [human-mouse/wiki#one-to-one](https://github.com/bioal/human-mouse/wiki#one-to-one)
-* 16,776 one-to-one pairs
-  * 15,679 preserved from HomoloGene
-  * 112 included in one-to-many or many-to-many HomoloGene
+* __16,776__ one-to-one pairs
+  * __15,679__ preserved from HomoloGene
+  * __112__ included in one-to-many or many-to-many HomoloGene
 * Table: [human_mouse.tsv](https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/human_mouse.tsv)
 
 # Memo
