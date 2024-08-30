@@ -1,5 +1,5 @@
 ```
-$ c gene_orthologs.gz l gz l ./biin/extract_human_mouse.pl
+$ c gene_orthologs.gz l gz l ./bin/extract_human_mouse.pl
 ```
 
 # Pages
