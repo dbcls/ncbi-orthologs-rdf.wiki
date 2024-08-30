@@ -1,3 +1,7 @@
+```
+$ c gene_orthologs.gz l gz
+```
+
 # Pages
 [human-mouse/wiki#one-to-one](https://github.com/bioal/human-mouse/wiki#one-to-one)
 * __16,776:__ one-to-one pairs in __NCBI Orthologs__
