@@ -19,3 +19,12 @@ Binary profile for each human gene (19,584 rows x 578 columns)
 
 Orthologous genes for each human gene (19,584 rows x 578 columns)
 * https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/ncbi_orthologs_human.gene_ids
+
+jQuery UIのオートコンプリートなどの機能を使用している場合、ネイティブのJavaScriptで代替する方法、例えば、HTML5の`<datalist>`を使って、オートコンプリートを実現する方法があります。
+```
+<input list="tagsList" id="tags" name="tags" style="width: 250px">
+<datalist id="tagsList">
+  <option value="Pan troglodytes">
+  <option value="Gorilla gorilla gorilla">
+</datalist>
+```
