@@ -2,8 +2,6 @@
 $ c gene_orthologs.gz l gz l ./bin/extract_human_mouse.pl
 ```
 
-# Memo
-
 vertebrates, insects etc. のゲノム
 * All vs all の生物種でリンクがあるわけではない
 * リファレンスゲノム(ヒトなど)の遺伝子をハブとして、新しいゲノムの遺伝子へリンクしている
