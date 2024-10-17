@@ -31,6 +31,10 @@ jQuery UIのオートコンプリートなどの機能を使用している場�
 $ c gene_orthologs.gz l gz l ./bin/extract_human_mouse.pl
 ```
 
+```
+$ c gene_orthologs.gz l gz l ../bin/ncbi_orthologs_rdf.pl > gene_orthologs.ttl 2> err &
+```
+
 # ChageLog
 * bin/ moved from https://github.com/dbcls/ncbigene-rdf
 
