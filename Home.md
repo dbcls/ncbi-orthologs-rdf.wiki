@@ -1,3 +1,5 @@
+自動化
+
 ```
 $ ./bin/update_ncbi_rdf
 ```
