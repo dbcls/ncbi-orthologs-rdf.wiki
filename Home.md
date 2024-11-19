@@ -1,3 +1,9 @@
+```
+$ ./bin/update_ncbi_rdf
+```
+
+# Memo
+
 For 19,584 human genes, orthologous genes were identified in other organisms
 
 List of 578 organisms:
@@ -12,7 +18,6 @@ Binary profile for each human gene (19,584 rows x 578 columns)
 Orthologous genes for each human gene (19,584 rows x 578 columns)
 * https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/ncbi_orthologs_human.gene_ids
 
-# Memo
 vertebrates, insects etc. のゲノム
 * All vs all の生物種でリンクがあるわけではない
 * リファレンスゲノム(ヒトなど)の遺伝子をハブとして、新しいゲノムの遺伝子へリンクしている
