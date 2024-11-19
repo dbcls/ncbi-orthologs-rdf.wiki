@@ -1,7 +1,6 @@
 ### RDF化 自動化
 * 毎時間、`ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz` のタイムスタンプを見に行く
-* ローカルにあるファイルより新しかったら、ダウンロードする
-* スクリプトを走らせて、RDF化する
+* ローカルにあるファイルより新しかったら、ダウンロードして、RDF化する
 ```
 $ ./bin/update_ncbi_rdf
 ```
