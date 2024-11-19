@@ -2,7 +2,7 @@
 * 毎時間、`ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz` のタイムスタンプを見に行く
 * ローカルにあるファイルより新しかったら、ダウンロードして、RDF化する
 ```
-$ ./bin/update_ncbi_rdf
+$ ./bin/update_ncbi_rdf &
 ```
 
 # Memo
