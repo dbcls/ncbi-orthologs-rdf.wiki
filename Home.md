@@ -35,10 +35,9 @@ $ c gene_orthologs.gz l gz l ./bin/extract_human_mouse.pl
 $ c gene_orthologs.gz l gz l ../bin/ncbi_orthologs_rdf.pl > gene_orthologs.ttl 2> err &
 ```
 
-# auto update
+# 自動化
 ```
-$ go tmp
-$ ~/github/dbcls/ncbi-orthologs-rdf/bin/update_ncbi_rdf > log 2> err &
+$ ./bin/update_ncbi_rdf > log 2> err &
 ```
 
 # ChageLog
