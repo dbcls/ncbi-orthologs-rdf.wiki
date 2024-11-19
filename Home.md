@@ -1,4 +1,4 @@
-### RDF化の自動化
+# RDF化の自動化
 * 毎時間、`ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz` のタイムスタンプを見に行く
 * ローカルにあるファイルより新しかったら、ダウンロードして、RDF化する
 ```
