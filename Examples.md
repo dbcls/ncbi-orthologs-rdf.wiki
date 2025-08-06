@@ -1,7 +1,7 @@
 **エンドポイント** https://rdfportal.org/ncbi/sparql
 
 **クエリ例1** :
-ヒトの遺伝子(NCBI Gene 128, 217)を、マウスのオーソログ遺伝子にマッピングする
+ヒトの遺伝子(NCBI Gene 217, 128)を、マウスのオーソログ遺伝子にマッピングする
 
 ```sparql
 PREFIX taxid: <http://identifiers.org/taxonomy/>
@@ -12,7 +12,7 @@ PREFIX : <https://dbcls.github.io/ncbigene-rdf/ontology.ttl#>
 
 SELECT ?human_gene_id ?mouse_gene_id
 WHERE {
-  VALUES ?human_gene { ncbigene:128 ncbigene:217 }
+  VALUES ?human_gene { ncbigene:217 ncbigene:128 }
   ?human_gene orth:hasOrtholog ?mouse_gene .
   ?human_gene :taxid taxid:9606 ;
       dct:identifier ?human_gene_id .
