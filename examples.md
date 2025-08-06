@@ -1,30 +1,8 @@
 **エンドポイント** https://rdfportal.org/ncbi/sparql
 
-**クエリ例** :
+**クエリ例1** :
 ヒトの遺伝子(NCBI Gene 128, 217)に対して、マウスのオーソログ遺伝子を取得する
-```sparql
-PREFIX taxid: <http://identifiers.org/taxonomy/>
-PREFIX ncbigene: <http://identifiers.org/ncbigene/>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX orth: <http://purl.org/net/orth#>
-PREFIX : <https://dbcls.github.io/ncbigene-rdf/ontology.ttl#>
 
-SELECT *
-WHERE {
-  VALUES ?human_gene { ncbigene:128 ncbigene:217 }
-  ?human_gene orth:hasOrtholog ?mouse_gene .
-  ?human_gene :taxid taxid:9606 ;
-      rdfs:label ?human_symbol .
-  ?mouse_gene :taxid taxid:10090 ;
-      rdfs:label ?mouse_symbol .
-}
-```
-| human_gene   | mouse_gene     | human_symbol | mouse_symbol |
-| - | - | - | - |
-| ncbigene:217 | ncbigene:11669 | ALDH2        | Aldh2        |
-| ncbigene:128 | ncbigene:11532 | ADH5         | Adh5         |
-
-Gene IDだけが欲しい場合は
 ```sparql
 PREFIX taxid: <http://identifiers.org/taxonomy/>
 PREFIX ncbigene: <http://identifiers.org/ncbigene/>
@@ -46,3 +24,26 @@ WHERE {
 | - | - |
 | 217	| 11669 |
 | 128	| 11532 |
+
+**クエリ例2** : Gene symbolも欲しい場合
+```sparql
+PREFIX taxid: <http://identifiers.org/taxonomy/>
+PREFIX ncbigene: <http://identifiers.org/ncbigene/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX orth: <http://purl.org/net/orth#>
+PREFIX : <https://dbcls.github.io/ncbigene-rdf/ontology.ttl#>
+
+SELECT *
+WHERE {
+  VALUES ?human_gene { ncbigene:128 ncbigene:217 }
+  ?human_gene orth:hasOrtholog ?mouse_gene .
+  ?human_gene :taxid taxid:9606 ;
+      rdfs:label ?human_symbol .
+  ?mouse_gene :taxid taxid:10090 ;
+      rdfs:label ?mouse_symbol .
+}
+```
+| human_gene   | mouse_gene     | human_symbol | mouse_symbol |
+| - | - | - | - |
+| ncbigene:217 | ncbigene:11669 | ALDH2        | Aldh2        |
+| ncbigene:128 | ncbigene:11532 | ADH5         | Adh5         |
