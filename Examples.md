@@ -6,6 +6,7 @@
 ```sparql
 PREFIX taxid: <http://identifiers.org/taxonomy/>
 PREFIX ncbigene: <http://identifiers.org/ncbigene/>
+PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX orth: <http://purl.org/net/orth#>
 PREFIX : <https://dbcls.github.io/ncbigene-rdf/ontology.ttl#>
 
