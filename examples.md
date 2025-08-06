@@ -41,3 +41,8 @@ WHERE {
       dct:identifier ?mouse_gene_id .
 }
 ```
+
+| human_gene_id	| mouse_gene_id |
+| - | - |
+| 217	| 11669 |
+| 128	| 11532 |
