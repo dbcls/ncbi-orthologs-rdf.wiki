@@ -1,11 +1,11 @@
 エンドポイント https://rdfportal.org/ncbi/sparql
 
 ```sparql
-PREFIX orth: <http://purl.org/net/orth#>
 PREFIX taxid: <http://identifiers.org/taxonomy/>
 PREFIX ncbigene: <http://identifiers.org/ncbigene/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX orth: <http://purl.org/net/orth#>
 PREFIX : <https://dbcls.github.io/ncbigene-rdf/ontology.ttl#>
 
 SELECT *
