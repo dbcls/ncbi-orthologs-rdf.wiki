@@ -23,3 +23,19 @@ WHERE {
 | - | - | - | - |
 | ncbigene:217 | ncbigene:11669 | ALDH2        | Aldh2        |
 | ncbigene:128 | ncbigene:11532 | ADH5         | Adh5         |
+
+Gene symbolがいらない場合は
+```sparql
+PREFIX taxid: <http://identifiers.org/taxonomy/>
+PREFIX ncbigene: <http://identifiers.org/ncbigene/>
+PREFIX orth: <http://purl.org/net/orth#>
+PREFIX : <https://dbcls.github.io/ncbigene-rdf/ontology.ttl#>
+
+SELECT *
+WHERE {
+  VALUES ?human_gene { ncbigene:128 ncbigene:217 }
+  ?human_gene orth:hasOrtholog ?mouse_gene .
+  ?human_gene :taxid taxid:9606 .
+  ?mouse_gene :taxid taxid:10090 .
+}
+```
