@@ -26,7 +26,7 @@ WHERE {
 | 217	| 11669 |
 | 128	| 11532 |
 
-**クエリ例2** : Gene symbolも欲しい場合
+**クエリ例2** : Gene Symbolも欲しい場合
 ```sparql
 PREFIX taxid: <http://identifiers.org/taxonomy/>
 PREFIX ncbigene: <http://identifiers.org/ncbigene/>
