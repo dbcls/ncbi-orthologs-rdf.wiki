@@ -22,3 +22,7 @@ WHERE {
       dct:description ?mouse_description .
 }
 ```
+| human_gene   | mouse_gene     | human_symbol | human_description                                    | mouse_symbol | mouse_description |
+| - | - | - | - | - | - |
+| ncbigene:217 | ncbigene:11669 | ALDH2        | aldehyde dehydrogenase 2 family member               | Aldh2        | aldehyde dehydrogenase 2, mitochondrial |
+| ncbigene:128 | ncbigene:11532 | ADH5         | alcohol dehydrogenase 5 (class III), chi polypeptide | Adh5         | alcohol dehydrogenase 5 (class III), chi polypeptide |
