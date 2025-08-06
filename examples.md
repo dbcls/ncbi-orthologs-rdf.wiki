@@ -1,9 +1,6 @@
-SPARQL
-```sparql
-#!/usr/bin/env spang2
-# @endpoint https://rdfportal.org/ncbi/sparql
-# @option -vac
+エンドポイント https://rdfportal.org/ncbi/sparql
 
+```sparql
 PREFIX orth: <http://purl.org/net/orth#>
 PREFIX taxid: <http://identifiers.org/taxonomy/>
 PREFIX ncbigene: <http://identifiers.org/ncbigene/>
